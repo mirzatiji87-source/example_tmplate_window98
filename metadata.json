@@ -1,0 +1,6 @@
+{
+  "name": "Windows 98 Portfolio",
+  "description": "Interactive retro Windows 98 portfolio with authentic classic aesthetic, draggable windows, MS-DOS Prompt, 1-Page Fast CV, Device Manager Skills, Projects Explorer, DialUp Mail Composer, and multilingual support (Indonesian, English, Spanish, Japanese).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
