@@ -108,7 +108,7 @@ export const TRANSLATIONS: Record<Language, TranslationData> = {
     langCode: "id",
     flag: "🇮🇩",
     personal: {
-      name: "Alex Chen",
+      name: "Mirza Maulana",
       handle: "@alexchen_dev",
       title: "Senior Full-Stack Software Engineer",
       email: "alex.chen.engineer@gmail.com",
@@ -166,15 +166,15 @@ export const TRANSLATIONS: Record<Language, TranslationData> = {
       directContact: "Kontak Langsung:",
       responseTime: "Respon dalam 24 Jam",
       clippyTitle: "Asisten Office 98 (Clippy)",
-      clippySubtitle: "Asisten Portofolio Alex Chen",
-      clippyWelcome: "Halo! Kelihatannya Anda sedang melihat portofolio Alex Chen. Ada yang bisa saya bantu? Misalnya membuka CV 1 halaman, melihat proyek unggulan, atau melihat keahlian teknis?",
+      clippySubtitle: "Asisten Portofolio Mirza Maulana",
+      clippyWelcome: "Halo! Kelihatannya Anda sedang melihat portofolio Mirza Maulana. Ada yang bisa saya bantu? Misalnya membuka CV 1 halaman, melihat proyek unggulan, atau melihat keahlian teknis?",
       clippyThinking: "Clippy sedang memproses...",
-      askClippyPlaceholder: "Tanyakan sesuatu tentang Alex...",
+      askClippyPlaceholder: "Tanyakan sesuatu tentang Mirza...",
       quickPrompts: [
-        { label: "⚡ Buka CV Cepat", query: "Bisa lihat ringkasan CV Alex?" },
+        { label: "⚡ Buka CV Cepat", query: "Bisa lihat ringkasan CV Mirza?" },
         { label: "💼 Proyek Unggulan", query: "Apa saja proyek unggulan yang pernah dibuat?" },
-        { label: "⚙️ Keahlian Teknis", query: "Apa teknologi dan keahlian utama Alex?" },
-        { label: "✉️ Hubungi Alex", query: "Bagaimana cara menghubungi atau merekrut Alex?" },
+        { label: "⚙️ Keahlian Teknis", query: "Apa teknologi dan keahlian utama Mirza?" },
+        { label: "✉️ Hubungi Mirza", query: "Bagaimana cara menghubungi atau merekrut Mirza?" },
       ],
       shutdownTitle: "Matikan Windows 98",
       shutdownPrompt: "Apa yang ingin Anda lakukan pada komputer ini?",
@@ -233,7 +233,7 @@ export const TRANSLATIONS: Record<Language, TranslationData> = {
         badge: 'Online',
         badgeColor: 'blue',
         position: { x: 125, y: 125 },
-        description: 'Hubungi Alex untuk peluang kerja, konsultasi atau kolaborasi'
+        description: 'Hubungi Mirza untuk peluang kerja, konsultasi atau kolaborasi'
       },
       {
         id: 'media-player',
@@ -493,11 +493,11 @@ export const TRANSLATIONS: Record<Language, TranslationData> = {
       }
     ],
     aboutContent: `===================================================================
-BACA_TentangSaya.txt - Kisah Karier & Rekayasa Alex Chen
+BACA_TentangSaya.txt - Kisah Karier & Rekayasa Mirza Maulana
 Terakhir Diperbarui: Agustus 2026 | Format: Windows Notepad 98
 ===================================================================
 
-Halo! Nama saya Alex Chen, seorang Senior Full-Stack Software Engineer yang berdomisili di San Francisco, California.
+Halo! Nama saya Mirza Maulana, seorang Senior Full-Stack Software Engineer yang berdomisili di San Francisco, California.
 
 [ AWAL MULA PERJALANAN ]
 Saya pertama kali belajar pemrograman di depan komputer Windows 98 dengan monitor tabung CRT krem. Dari mengutak-atik tag HTML sederhana dan menulis skrip logika, saya jatuh cinta pada dunia rekayasa perangkat lunak dan arsitektur sistem.
@@ -528,7 +528,7 @@ LinkedIn: https://linkedin.com
 `,
     terminal: {
       bootText: `Microsoft(R) Windows 98 Second Edition
-(C)Copyright Microsoft Corp 1981-1998. Portofolio Alex Chen.
+(C)Copyright Microsoft Corp 1981-1998. Portofolio Mirza Maulana.
 
 Ketik 'help' untuk daftar perintah yang tersedia.
 Ketik 'fastcv' untuk membuka ringkasan CV rekruter.
@@ -547,7 +547,7 @@ Ketik 'projects' untuk melihat daftar proyek.`,
   cat <file>   - Membaca file (contoh: 'cat resume.txt')
   shutdown     - Membuka dialog matikan komputer
 -----------------------------------------------------------`,
-      whoamiText: `PROFIL PENGEMBANG: Alex Chen
+      whoamiText: `PROFIL PENGEMBANG: Mirza Maulana
 JABATAN: Senior Full-Stack Software Engineer (Pengalaman 7+ Tahun)
 SPESIALISASI: React 19, TypeScript, Node.js, Go, PostgreSQL, AWS/Cloud
 LOKASI: San Francisco, CA (Terbuka untuk Remote Worldwide)
@@ -565,27 +565,27 @@ Tips: Ketik 'fastcv' untuk membuka CV siap cetak!`,
     clippyKnowledge: [
       {
         keywords: ['rekrut', 'hire', 'gaji', 'kerja', 'posisi', 'lowongan', 'tersedia', 'kontrak'],
-        response: "Kelihatannya Anda tertarik merekrut Alex Chen! Alex saat ini terbuka untuk posisi Senior/Lead Full-Stack Engineer (Remote atau Hybrid). Apakah Anda ingin saya membuka jendela CV 1 Halaman atau menampilkan kontak?"
+        response: "Kelihatannya Anda tertarik merekrut Mirza Maulana! Mirza saat ini terbuka untuk posisi Senior/Lead Full-Stack Engineer (Remote atau Hybrid). Apakah Anda ingin saya membuka jendela CV 1 Halaman atau menampilkan kontak?"
       },
       {
         keywords: ['proyek', 'portofolio', 'aplikasi', 'repo', 'karya', 'project'],
-        response: "Alex telah membangun berbagai aplikasi produksi, di antaranya platform kolaborasi real-time OmniFlow dan mesin e-commerce berkecepatan tinggi HyperScale. Mau saya bukakan Explorer Proyek?"
+        response: "Mirza telah membangun berbagai aplikasi produksi, di antaranya platform kolaborasi real-time OmniFlow dan mesin e-commerce berkecepatan tinggi HyperScale. Mau saya bukakan Explorer Proyek?"
       },
       {
         keywords: ['keahlian', 'skill', 'teknologi', 'stack', 'react', 'typescript', 'golang', 'node', 'database'],
-        response: "Keahlian utama Alex mencakup React 19, TypeScript, Next.js, Node.js, Go (Golang), PostgreSQL, Redis, dan Docker/Kubernetes. Anda dapat melihat detail lengkapnya di Device Manager!"
+        response: "Keahlian utama Mirza mencakup React 19, TypeScript, Next.js, Node.js, Go (Golang), PostgreSQL, Redis, dan Docker/Kubernetes. Anda dapat melihat detail lengkapnya di Device Manager!"
       },
       {
         keywords: ['kontak', 'email', 'hubungi', 'telepon', 'pesan', 'linkedin'],
-        response: "Anda dapat menghubungi Alex langsung melalui email di alex.chen.engineer@gmail.com atau melalui LinkedIn. Alex membalas pesan dalam 24 jam!"
+        response: "Anda dapat menghubungi Mirza langsung melalui email di alex.chen.engineer@gmail.com atau melalui LinkedIn. Mirza membalas pesan dalam 24 jam!"
       },
       {
         keywords: ['pengalaman', 'tahun', 'sejarah', 'kantor', 'karier', 'kuliah'],
-        response: "Alex memiliki pengalaman rekayasa perangkat lunak selama 7+ tahun, termasuk memimpin tim full-stack di NovaCloud dan Apex Digital. Alex adalah lulusan Ilmu Komputer dari UC Berkeley (Magna Cum Laude)."
+        response: "Mirza memiliki pengalaman rekayasa perangkat lunak selama 7+ tahun, termasuk memimpin tim full-stack di NovaCloud dan Apex Digital. Mirza adalah lulusan Ilmu Komputer dari UC Berkeley (Magna Cum Laude)."
       },
       {
         keywords: ['halo', 'hai', 'hei', 'siapa kamu', 'bantuan'],
-        response: "Halo! Saya Clippy, asisten Windows 98 untuk portofolio Alex Chen. Saya siap membantu Anda menemukan resume, proyek, keahlian teknis, atau informasi kontak Alex!"
+        response: "Halo! Saya Clippy, asisten Windows 98 untuk portofolio Mirza Maulana. Saya siap membantu Anda menemukan resume, proyek, keahlian teknis, atau informasi kontak Mirza!"
       }
     ]
   },
@@ -596,7 +596,7 @@ Tips: Ketik 'fastcv' untuk membuka CV siap cetak!`,
     langCode: "en",
     flag: "🇺🇸",
     personal: {
-      name: "Alex Chen",
+      name: "Mirza Maulana",
       handle: "@alexchen_dev",
       title: "Senior Full-Stack Software Engineer",
       email: "alex.chen.engineer@gmail.com",
@@ -654,15 +654,15 @@ Tips: Ketik 'fastcv' untuk membuka CV siap cetak!`,
       directContact: "Direct Inbox:",
       responseTime: "24h Turnaround",
       clippyTitle: "Office 98 Assistant (Clippy)",
-      clippySubtitle: "Alex Chen's Portfolio Helper",
-      clippyWelcome: "Hi there! It looks like you're browsing Alex Chen's portfolio. Can I help you find his 1-page resume, explore featured projects, or check his technical skills?",
+      clippySubtitle: "Mirza Maulana's Portfolio Helper",
+      clippyWelcome: "Hi there! It looks like you're browsing Mirza Maulana's portfolio. Can I help you find his 1-page resume, explore featured projects, or check his technical skills?",
       clippyThinking: "Clippy is thinking...",
-      askClippyPlaceholder: "Ask Clippy anything about Alex...",
+      askClippyPlaceholder: "Ask Clippy anything about Mirza...",
       quickPrompts: [
-        { label: "⚡ Fast Resume", query: "Can I see Alex's 1-page resume?" },
+        { label: "⚡ Fast Resume", query: "Can I see Mirza's 1-page resume?" },
         { label: "💼 Top Projects", query: "Show me his top featured projects" },
         { label: "⚙️ Core Skills", query: "What are his core technical skills?" },
-        { label: "✉️ Hire / Contact", query: "How do I contact or hire Alex?" },
+        { label: "✉️ Hire / Contact", query: "How do I contact or hire Mirza?" },
       ],
       shutdownTitle: "Shut Down Windows 98",
       shutdownPrompt: "What would you like the computer to do?",
@@ -981,11 +981,11 @@ Tips: Ketik 'fastcv' untuk membuka CV siap cetak!`,
       }
     ],
     aboutContent: `===================================================================
-README_AboutMe.txt - The Story of Alex Chen
+README_AboutMe.txt - The Story of Mirza Maulana
 Last Modified: August 2026 | Format: Windows Notepad 98
 ===================================================================
 
-Hi! I'm Alex Chen, a Senior Full-Stack Software Engineer based in San Francisco, California.
+Hi! I'm Mirza Maulana, a Senior Full-Stack Software Engineer based in San Francisco, California.
 
 [ ORIGIN STORY ]
 I wrote my first lines of code on an ivory-white Windows 98 PC with a chunky CRT monitor. From inspecting HTML page sources and building simple logic scripts, I developed a lifelong passion for high-speed computing and software engineering.
@@ -1016,7 +1016,7 @@ LinkedIn: https://linkedin.com
 `,
     terminal: {
       bootText: `Microsoft(R) Windows 98 Second Edition
-(C)Copyright Microsoft Corp 1981-1998. Alex Chen Portfolio.
+(C)Copyright Microsoft Corp 1981-1998. Mirza Maulana Portfolio.
 
 Type 'help' to display available commands.
 Type 'fastcv' to view recruiter 1-page resume.
@@ -1035,7 +1035,7 @@ Type 'projects' to browse software repositories.`,
   cat <file>   - Read file (e.g. 'cat resume.txt')
   shutdown     - Open system shutdown dialog
 -----------------------------------------------------------`,
-      whoamiText: `USER PROFILE: Alex Chen
+      whoamiText: `USER PROFILE: Mirza Maulana
 ROLE: Senior Full-Stack Software Engineer (7+ Years Experience)
 STACK: React 19, TypeScript, Node.js, Go, PostgreSQL, Redis, AWS
 LOCATION: San Francisco, CA (Open to Remote Worldwide)
@@ -1053,27 +1053,27 @@ Tip: Type 'fastcv' to view & print the 1-page PDF resume!`,
     clippyKnowledge: [
       {
         keywords: ['hire', 'recruit', 'job', 'salary', 'rate', 'available', 'contract', 'full-time', 'position'],
-        response: "It looks like you're looking to hire Alex! Alex is currently open to Senior/Lead Full-Stack or Frontend roles (Remote or Hybrid). Would you like me to open the Fast CV window or show contact details?"
+        response: "It looks like you're looking to hire Mirza! Mirza is currently open to Senior/Lead Full-Stack or Frontend roles (Remote or Hybrid). Would you like me to open the Fast CV window or show contact details?"
       },
       {
         keywords: ['project', 'work', 'portfolio', 'built', 'app', 'repo', 'github'],
-        response: "Alex has built several production systems including the OmniFlow real-time task platform and the HyperScale e-commerce engine. Would you like me to open the Projects Explorer?"
+        response: "Mirza has built several production systems including the OmniFlow real-time task platform and the HyperScale e-commerce engine. Would you like me to open the Projects Explorer?"
       },
       {
         keywords: ['skill', 'stack', 'tech', 'react', 'typescript', 'golang', 'node', 'database', 'postgres'],
-        response: "Alex's core technical stack includes React 19, TypeScript, Next.js, Node.js, Go, PostgreSQL, Redis, and Docker/Kubernetes. Check out the Device Manager for in-depth breakdown!"
+        response: "Mirza's core technical stack includes React 19, TypeScript, Next.js, Node.js, Go, PostgreSQL, Redis, and Docker/Kubernetes. Check out the Device Manager for in-depth breakdown!"
       },
       {
         keywords: ['contact', 'email', 'phone', 'reach', 'linkedin', 'message'],
-        response: "You can reach Alex directly at alex.chen.engineer@gmail.com or via LinkedIn at linkedin.com/in/alexchen-dev. Quick response guaranteed within 24 hours!"
+        response: "You can reach Mirza directly at alex.chen.engineer@gmail.com or via LinkedIn at linkedin.com/in/alexchen-dev. Quick response guaranteed within 24 hours!"
       },
       {
         keywords: ['experience', 'years', 'history', 'company', 'background', 'education'],
-        response: "Alex has 7+ years of professional software engineering experience, including senior roles at NovaCloud and Apex Digital. Graduated Magna Cum Laude from UC Berkeley CS."
+        response: "Mirza has 7+ years of professional software engineering experience, including senior roles at NovaCloud and Apex Digital. Graduated Magna Cum Laude from UC Berkeley CS."
       },
       {
         keywords: ['hello', 'hi', 'hey', 'who are you', 'help'],
-        response: "Hi there! I'm Clippy, your Windows 98 desktop assistant for Alex Chen's portfolio. I can help you find his resume, browse his projects, or check his technical skills!"
+        response: "Hi there! I'm Clippy, your Windows 98 desktop assistant for Mirza Maulana's portfolio. I can help you find his resume, browse his projects, or check his technical skills!"
       }
     ]
   },
@@ -1084,7 +1084,7 @@ Tip: Type 'fastcv' to view & print the 1-page PDF resume!`,
     langCode: "es",
     flag: "🇪🇸",
     personal: {
-      name: "Alex Chen",
+      name: "Mirza Maulana",
       handle: "@alexchen_dev",
       title: "Ingeniero de Software Full-Stack Senior",
       email: "alex.chen.engineer@gmail.com",
@@ -1142,15 +1142,15 @@ Tip: Type 'fastcv' to view & print the 1-page PDF resume!`,
       directContact: "Bandeja Directa:",
       responseTime: "Respuesta en 24 Horas",
       clippyTitle: "Asistente de Office 98 (Clippy)",
-      clippySubtitle: "Asistente del Portafolio de Alex Chen",
-      clippyWelcome: "¡Hola! Parece que estás explorando el portafolio de Alex Chen. ¿Te gustaría que te ayude a ver su currículum de 1 página, sus proyectos principales o sus habilidades técnicas?",
+      clippySubtitle: "Asistente del Portafolio de Mirza Maulana",
+      clippyWelcome: "¡Hola! Parece que estás explorando el portafolio de Mirza Maulana. ¿Te gustaría que te ayude a ver su currículum de 1 página, sus proyectos principales o sus habilidades técnicas?",
       clippyThinking: "Clippy está procesando...",
-      askClippyPlaceholder: "Pregúntale a Clippy sobre Alex...",
+      askClippyPlaceholder: "Pregúntale a Clippy sobre Mirza...",
       quickPrompts: [
-        { label: "⚡ Ver Currículum", query: "¿Puedo ver el currículum de 1 página de Alex?" },
+        { label: "⚡ Ver Currículum", query: "¿Puedo ver el currículum de 1 página de Mirza?" },
         { label: "💼 Proyectos Clave", query: "¿Cuáles son sus proyectos más destacados?" },
         { label: "⚙️ Habilidades", query: "¿Cuáles son sus principales tecnologías y habilidades?" },
-        { label: "✉️ Contactar", query: "¿Cómo puedo contactar o contratar a Alex?" },
+        { label: "✉️ Contactar", query: "¿Cómo puedo contactar o contratar a Mirza?" },
       ],
       shutdownTitle: "Apagar Windows 98",
       shutdownPrompt: "¿Qué desea que haga el equipo?",
@@ -1469,11 +1469,11 @@ Tip: Type 'fastcv' to view & print the 1-page PDF resume!`,
       }
     ],
     aboutContent: `===================================================================
-LEEME_SobreMi.txt - La Trayectoria de Alex Chen
+LEEME_SobreMi.txt - La Trayectoria de Mirza Maulana
 Última Modificación: Agosto 2026 | Formato: Bloc de Notas de Windows 98
 ===================================================================
 
-¡Hola! Soy Alex Chen, un Ingeniero de Software Full-Stack Senior radicado en San Francisco, California.
+¡Hola! Soy Mirza Maulana, un Ingeniero de Software Full-Stack Senior radicado en San Francisco, California.
 
 [ HISTORIA DE ORIGEN ]
 Escribí mis primeras líneas de código en una computadora Windows 98 de color marfil con monitor CRT. Desde inspeccionar el código fuente de páginas web hasta crear pequeños scripts de lógica, desarrollé una pasión duradera por la informática y el desarrollo de software.
@@ -1504,7 +1504,7 @@ LinkedIn: https://linkedin.com
 `,
     terminal: {
       bootText: `Microsoft(R) Windows 98 Segunda Edición
-(C)Copyright Microsoft Corp 1981-1998. Portafolio de Alex Chen.
+(C)Copyright Microsoft Corp 1981-1998. Portafolio de Mirza Maulana.
 
 Escriba 'help' para ver la lista de comandos disponibles.
 Escriba 'fastcv' para abrir el resumen de currículum de 1 página.
@@ -1523,7 +1523,7 @@ Escriba 'projects' para explorar los proyectos de software.`,
   cat <file>   - Lee un archivo (ej: 'cat resume.txt')
   shutdown     - Abre el cuadro de diálogo para apagar el equipo
 -----------------------------------------------------------`,
-      whoamiText: `PERFIL DE USUARIO: Alex Chen
+      whoamiText: `PERFIL DE USUARIO: Mirza Maulana
 CARGO: Ingeniero de Software Full-Stack Senior (7+ Años de Experiencia)
 TECNOLOGÍAS: React 19, TypeScript, Node.js, Go, PostgreSQL, Redis, AWS
 UBICACIÓN: San Francisco, CA (Disponible para Trabajo Remoto)
@@ -1541,27 +1541,27 @@ Consejo: ¡Escriba 'fastcv' para abrir el currículum listo para imprimir!`,
     clippyKnowledge: [
       {
         keywords: ['contratar', 'empleo', 'trabajo', 'salario', 'disponible', 'contrato', 'puesto', 'vacante'],
-        response: "¡Parece que tienes interés en contratar a Alex Chen! Actualmente está disponible para roles Full-Stack o Frontend Senior (Remoto o Híbrido). ¿Deseas que abra el currículum de 1 página o te muestre sus datos de contacto?"
+        response: "¡Parece que tienes interés en contratar a Mirza Maulana! Actualmente está disponible para roles Full-Stack o Frontend Senior (Remoto o Híbrido). ¿Deseas que abra el currículum de 1 página o te muestre sus datos de contacto?"
       },
       {
         keywords: ['proyecto', 'portafolio', 'repositorio', 'app', 'codigo', 'github'],
-        response: "Alex ha desarrollado varios proyectos en producción, incluidos la plataforma de tareas en tiempo real OmniFlow y el motor de comercio electrónico HyperScale. ¿Quieres que abra el Explorador de Proyectos?"
+        response: "Mirza ha desarrollado varios proyectos en producción, incluidos la plataforma de tareas en tiempo real OmniFlow y el motor de comercio electrónico HyperScale. ¿Quieres que abra el Explorador de Proyectos?"
       },
       {
         keywords: ['habilidad', 'tecnologia', 'stack', 'react', 'typescript', 'golang', 'node', 'database'],
-        response: "El stack principal de Alex incluye React 19, TypeScript, Next.js, Node.js, Go, PostgreSQL, Redis y Docker/Kubernetes. ¡Puedes ver el desglose en el Administrador de Dispositivos!"
+        response: "El stack principal de Mirza incluye React 19, TypeScript, Next.js, Node.js, Go, PostgreSQL, Redis y Docker/Kubernetes. ¡Puedes ver el desglose en el Administrador de Dispositivos!"
       },
       {
         keywords: ['contacto', 'correo', 'email', 'telefono', 'linkedin', 'mensaje'],
-        response: "Puedes escribirle a Alex directamente a alex.chen.engineer@gmail.com o contactarlo por LinkedIn. ¡Suele responder en menos de 24 horas!"
+        response: "Puedes escribirle a Mirza directamente a alex.chen.engineer@gmail.com o contactarlo por LinkedIn. ¡Suele responder en menos de 24 horas!"
       },
       {
         keywords: ['experiencia', 'años', 'historia', 'empresa', 'educacion', 'carrera'],
-        response: "Alex cuenta con más de 7 años de experiencia profesional como ingeniero de software, habiendo trabajado en NovaCloud y Apex Digital. Se graduó Magna Cum Laude en Ciencias de la Computación en UC Berkeley."
+        response: "Mirza cuenta con más de 7 años de experiencia profesional como ingeniero de software, habiendo trabajado en NovaCloud y Apex Digital. Se graduó Magna Cum Laude en Ciencias de la Computación en UC Berkeley."
       },
       {
         keywords: ['hola', 'buenos dias', 'quien eres', 'ayuda'],
-        response: "¡Hola! Soy Clippy, tu asistente de Windows 98 para el portafolio de Alex Chen. ¡Puedo ayudarte a encontrar su currículum, ver sus proyectos o consultar sus habilidades técnicas!"
+        response: "¡Hola! Soy Clippy, tu asistente de Windows 98 para el portafolio de Mirza Maulana. ¡Puedo ayudarte a encontrar su currículum, ver sus proyectos o consultar sus habilidades técnicas!"
       }
     ]
   },
@@ -1572,7 +1572,7 @@ Consejo: ¡Escriba 'fastcv' para abrir el currículum listo para imprimir!`,
     langCode: "ja",
     flag: "🇯🇵",
     personal: {
-      name: "Alex Chen (アレックス・チェン)",
+      name: "Mirza Maulana (アレックス・チェン)",
       handle: "@alexchen_dev",
       title: "シニア フルスタック ソフトウェアエンジニア",
       email: "alex.chen.engineer@gmail.com",
@@ -1630,15 +1630,15 @@ Consejo: ¡Escriba 'fastcv' para abrir el currículum listo para imprimir!`,
       directContact: "直接連絡先:",
       responseTime: "24時間以内に返信",
       clippyTitle: "Office 98 アシスタント (クリッパー)",
-      clippySubtitle: "Alex Chen ポートフォリオ案内役",
-      clippyWelcome: "こんにちは！Alex Chen のポートフォリオへようこそ。1枚要約レジュメの表示、主要プロジェクトの案内、技術スキルの確認など、何かお手伝いできることはありますか？",
+      clippySubtitle: "Mirza Maulana ポートフォリオ案内役",
+      clippyWelcome: "こんにちは！Mirza Maulana のポートフォリオへようこそ。1枚要約レジュメの表示、主要プロジェクトの案内、技術スキルの確認など、何かお手伝いできることはありますか？",
       clippyThinking: "クリッパーが考え中...",
-      askClippyPlaceholder: "Alex についてクリッパーに質問...",
+      askClippyPlaceholder: "Mirza についてクリッパーに質問...",
       quickPrompts: [
-        { label: "⚡ 1枚レジュメ", query: "Alexの要約レジュメを見せてください" },
+        { label: "⚡ 1枚レジュメ", query: "Mirzaの要約レジュメを見せてください" },
         { label: "💼 主要プロジェクト", query: "代表的な制作実績やプロジェクトを教えてください" },
         { label: "⚙️ 得意スキル", query: "主な技術スタックと得意分野は何ですか？" },
-        { label: "✉️ お問い合わせ", query: "Alexへの連絡方法や採用について教えてください" },
+        { label: "✉️ お問い合わせ", query: "Mirzaへの連絡方法や採用について教えてください" },
       ],
       shutdownTitle: "Windows の終了",
       shutdownPrompt: "コンピュータをどのようにしますか？",
@@ -1957,11 +1957,11 @@ Consejo: ¡Escriba 'fastcv' para abrir el currículum listo para imprimir!`,
       }
     ],
     aboutContent: `===================================================================
-はじめにお読みください.txt - Alex Chen の自己紹介とエンジニアとしての歩み
+はじめにお読みください.txt - Mirza Maulana の自己紹介とエンジニアとしての歩み
 最終更新: 2026年8月 | 形式: Windows 98 メモ帳
 ===================================================================
 
-こんにちは！サンフランシスコ在住のシニアフルスタックソフトウェアエンジニア、Alex Chen（アレックス・チェン）です。
+こんにちは！サンフランシスコ在住のシニアフルスタックソフトウェアエンジニア、Mirza Maulana（アレックス・チェン）です。
 
 [ エンジニアリングの原点 ]
 私が初めてプログラミングに出会ったのは、ベージュ色の丸みのあるCRTモニターを積んだWindows 98 PCでした。WebページのHTMLソースを覗き見たり、簡単なスクリプトを組み立てていくうちに、コンピュータとソフトウェアの世界に夢中になりました。
@@ -1992,7 +1992,7 @@ LinkedIn: https://linkedin.com
 `,
     terminal: {
       bootText: `Microsoft(R) Windows 98 Second Edition
-(C)Copyright Microsoft Corp 1981-1998. Alex Chen ポートフォリオ.
+(C)Copyright Microsoft Corp 1981-1998. Mirza Maulana ポートフォリオ.
 
 'help' と入力すると利用可能なコマンド一覧を表示します。
 'fastcv' で採用担当者向け1枚要約レジュメを開きます。
@@ -2011,7 +2011,7 @@ LinkedIn: https://linkedin.com
   cat <file>   - テキストファイルを表示 (例: 'cat resume.txt')
   shutdown     - Windows の終了ダイアログを開く
 -----------------------------------------------------------`,
-      whoamiText: `開発者プロフィール: Alex Chen (アレックス・チェン)
+      whoamiText: `開発者プロフィール: Mirza Maulana (アレックス・チェン)
 職種: シニア フルスタック ソフトウェアエンジニア (実務7年以上)
 技術スタック: React 19, TypeScript, Node.js, Go, PostgreSQL, Redis, AWS
 拠点: 米国 サンフランシスコ (リモート勤務対応)
@@ -2029,27 +2029,27 @@ LinkedIn: https://linkedin.com
     clippyKnowledge: [
       {
         keywords: ['採用', '仕事', '年収', '給与', '正社員', '契約', 'ポジション', 'hire', 'recruit'],
-        response: "Alex Chen の採用をご検討いただきありがとうございます！Alex は現在、シニア/リード フルスタックまたはフロントエンドのポジション（リモートまたはハイブリッド）に就業可能です。1枚要約レジュメを開きますか？"
+        response: "Mirza Maulana の採用をご検討いただきありがとうございます！Mirza は現在、シニア/リード フルスタックまたはフロントエンドのポジション（リモートまたはハイブリッド）に就業可能です。1枚要約レジュメを開きますか？"
       },
       {
         keywords: ['プロジェクト', '実績', '作品', '制作', 'repo', 'github', 'project'],
-        response: "Alex はリアルタイムタスク管理基盤『OmniFlow』や高トラフィックEC決済基盤『HyperScale』など、本番環境で稼働する実績を多数手掛けています。プロジェクト一覧を開きますか？"
+        response: "Mirza はリアルタイムタスク管理基盤『OmniFlow』や高トラフィックEC決済基盤『HyperScale』など、本番環境で稼働する実績を多数手掛けています。プロジェクト一覧を開きますか？"
       },
       {
         keywords: ['スキル', '技術', 'react', 'typescript', 'golang', 'node', 'database', 'postgres'],
-        response: "Alex の主要技術スタックは React 19, TypeScript, Next.js, Node.js, Go, PostgreSQL, Redis, Docker/Kubernetes です。デバイスマネージャーで詳細なベンチマークをご確認いただけます！"
+        response: "Mirza の主要技術スタックは React 19, TypeScript, Next.js, Node.js, Go, PostgreSQL, Redis, Docker/Kubernetes です。デバイスマネージャーで詳細なベンチマークをご確認いただけます！"
       },
       {
         keywords: ['連絡', 'メール', '問い合わせ', 'contact', 'linkedin'],
-        response: "Alex へのご連絡は alex.chen.engineer@gmail.com または LinkedIn から直接可能です。通常24時間以内にご返信いたします！"
+        response: "Mirza へのご連絡は alex.chen.engineer@gmail.com または LinkedIn から直接可能です。通常24時間以内にご返信いたします！"
       },
       {
         keywords: ['経歴', '職歴', '学歴', '大学', '何年', '経験'],
-        response: "Alex は7年以上の実務経験があり、NovaCloud や Apex Digital でリードエンジニアを務めました。UCバークレー校の計算機科学科を優秀な成績（Magna Cum Laude）で卒業しています。"
+        response: "Mirza は7年以上の実務経験があり、NovaCloud や Apex Digital でリードエンジニアを務めました。UCバークレー校の計算機科学科を優秀な成績（Magna Cum Laude）で卒業しています。"
       },
       {
         keywords: ['こんにちは', 'はじめまして', '誰', 'ヘルプ', 'hello'],
-        response: "こんにちは！私は Windows 98 のオフィスアシスタント（クリッパー）です。Alex Chen のレジュメや制作実績、スキルのご案内をいたします！何でもお尋ねください。"
+        response: "こんにちは！私は Windows 98 のオフィスアシスタント（クリッパー）です。Mirza Maulana のレジュメや制作実績、スキルのご案内をいたします！何でもお尋ねください。"
       }
     ]
   }
