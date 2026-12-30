@@ -116,7 +116,7 @@ export const TRANSLATIONS: Record<Language, TranslationData> = {
       status: "Tersedia untuk Posisi Senior / Lead Engineer",
       bio: "Software engineer dengan pengalaman 7+ tahun dalam merancang aplikasi web modern performa tinggi, sistem terdistribusi mikroservis, dan arsitektur data skalabel. Berfokus pada kode yang bersih, type-safe, andal, dan ramah pengguna.",
       github: "https://github.com",
-      linkedin: "https://linkedin.com",
+      linkedin: "https://www.linkedin.com/in/mirza-maulana-506717391/",
       systemSpecs: {
         os: "Microsoft Windows 98 Second Edition v4.10.2222 A",
         cpu: "Intel Core i7 / AMD Ryzen (Workstation Mode)",
@@ -524,7 +524,7 @@ Silakan jelajahi aplikasi di desktop ini, lihat CV ringkas 1 halaman, atau kirim
 
 Kontak Email: email-belum-ditambahkan@example.com
 GitHub: https://github.com
-LinkedIn: https://linkedin.com
+LinkedIn: https://www.linkedin.com/in/mirza-maulana-506717391/
 `,
     terminal: {
       bootText: `Microsoft(R) Windows 98 Second Edition
@@ -555,7 +555,7 @@ PRINSIP: "Bangun perangkat lunak yang cepat, andal, dan memecahkan masalah nyata
       contactText: `INFORMASI KONTAK:
 -----------------------------------------------------------
 ✉️  Email:     email-belum-ditambahkan@example.com
-💼  LinkedIn:  linkedin.com/in/mirza-maulana-506717391
+💼  LinkedIn:  www.linkedin.com/in/mirza-maulana-506717391
 🐙  GitHub:    github.com/mirzatiji87-source
 📍  Lokasi:    San Francisco, CA (Remote Friendly)
 -----------------------------------------------------------
@@ -604,7 +604,7 @@ Tips: Ketik 'fastcv' untuk membuka CV siap cetak!`,
       status: "Available for Senior / Lead Full-Stack Roles",
       bio: "Software engineer with 7+ years of experience building high-performance web applications, scalable distributed backend services, and clean data architectures. Dedicated to type-safe, maintainable, and human-centric software.",
       github: "https://github.com",
-      linkedin: "https://linkedin.com",
+      linkedin: "https://www.linkedin.com/in/mirza-maulana-506717391/",
       systemSpecs: {
         os: "Microsoft Windows 98 Second Edition v4.10.2222 A",
         cpu: "Intel Core i7 / AMD Ryzen (Workstation Mode)",
@@ -1012,7 +1012,7 @@ Feel free to explore the desktop icons, check out the 1-page Fast CV, or reach o
 
 Email: email-belum-ditambahkan@example.com
 GitHub: https://github.com
-LinkedIn: https://linkedin.com
+LinkedIn: https://www.linkedin.com/in/mirza-maulana-506717391/
 `,
     terminal: {
       bootText: `Microsoft(R) Windows 98 Second Edition
@@ -1043,7 +1043,7 @@ PHILOSOPHY: "Build software that feels instant, runs reliably, and solves real p
       contactText: `CONTACT CHANNELS:
 -----------------------------------------------------------
 ✉️  Email:     email-belum-ditambahkan@example.com
-💼  LinkedIn:  linkedin.com/in/mirza-maulana-506717391
+💼  LinkedIn:  www.linkedin.com/in/mirza-maulana-506717391
 🐙  GitHub:    github.com/mirzatiji87-source
 📍  Location:  San Francisco, CA (Remote Friendly)
 -----------------------------------------------------------
@@ -1065,7 +1065,7 @@ Tip: Type 'fastcv' to view & print the 1-page PDF resume!`,
       },
       {
         keywords: ['contact', 'email', 'phone', 'reach', 'linkedin', 'message'],
-        response: "You can reach Mirza directly at email-belum-ditambahkan@example.com or via LinkedIn at linkedin.com/in/mirza-maulana-506717391. Quick response guaranteed within 24 hours!"
+        response: "You can reach Mirza directly at email-belum-ditambahkan@example.com or via LinkedIn at www.linkedin.com/in/mirza-maulana-506717391. Quick response guaranteed within 24 hours!"
       },
       {
         keywords: ['experience', 'years', 'history', 'company', 'background', 'education'],
@@ -1092,7 +1092,7 @@ Tip: Type 'fastcv' to view & print the 1-page PDF resume!`,
       status: "Disponible para Roles Senior / Líder Técnico",
       bio: "Ingeniero de software con más de 7 años de experiencia construyendo aplicaciones web modernas de alto rendimiento, microservicios escalables y arquitecturas de datos seguras. Comprometido con código tipado, robusto y centrado en las personas.",
       github: "https://github.com",
-      linkedin: "https://linkedin.com",
+      linkedin: "https://www.linkedin.com/in/mirza-maulana-506717391/",
       systemSpecs: {
         os: "Microsoft Windows 98 Segunda Edición v4.10.2222 A",
         cpu: "Intel Core i7 / AMD Ryzen (Modo Estación de Trabajo)",
@@ -1500,7 +1500,7 @@ Actualmente estoy disponible para:
 
 Correo: email-belum-ditambahkan@example.com
 GitHub: https://github.com
-LinkedIn: https://linkedin.com
+LinkedIn: https://www.linkedin.com/in/mirza-maulana-506717391/
 `,
     terminal: {
       bootText: `Microsoft(R) Windows 98 Segunda Edición
@@ -1531,7 +1531,7 @@ FILOSOFÍA: "Crear software que sea rápido, confiable y resuelva problemas real
       contactText: `CANALES DE CONTACTO:
 -----------------------------------------------------------
 ✉️  Correo:    email-belum-ditambahkan@example.com
-💼  LinkedIn:  linkedin.com/in/mirza-maulana-506717391
+💼  LinkedIn:  www.linkedin.com/in/mirza-maulana-506717391
 🐙  GitHub:    github.com/mirzatiji87-source
 📍  Ubicación: San Francisco, CA (Remoto)
 -----------------------------------------------------------
@@ -1580,7 +1580,7 @@ Consejo: ¡Escriba 'fastcv' para abrir el currículum listo para imprimir!`,
       status: "シニア / リード エンジニア職に就業可能",
       bio: "7年以上の実務経験を持つソフトウェアエンジニア。高パフォーマンスなWebアプリケーション、スケーラブルなマイクロサービス、信頼性の高いデータ基盤の設計・開発を得意としています。型安全で保守性が高く、ユーザー体験に優れた設計を追求しています。",
       github: "https://github.com",
-      linkedin: "https://linkedin.com",
+      linkedin: "https://www.linkedin.com/in/mirza-maulana-506717391/",
       systemSpecs: {
         os: "Microsoft Windows 98 Second Edition v4.10.2222 A",
         cpu: "Intel Core i7 / AMD Ryzen (ワークステーションモード)",
@@ -1988,7 +1988,7 @@ Consejo: ¡Escriba 'fastcv' para abrir el currículum listo para imprimir!`,
 
 メール: email-belum-ditambahkan@example.com
 GitHub: https://github.com
-LinkedIn: https://linkedin.com
+LinkedIn: https://www.linkedin.com/in/mirza-maulana-506717391/
 `,
     terminal: {
       bootText: `Microsoft(R) Windows 98 Second Edition
@@ -2019,7 +2019,7 @@ LinkedIn: https://linkedin.com
       contactText: `連絡先一覧:
 -----------------------------------------------------------
 ✉️  メール:     email-belum-ditambahkan@example.com
-💼  LinkedIn:   linkedin.com/in/mirza-maulana-506717391
+💼  LinkedIn:   www.linkedin.com/in/mirza-maulana-506717391
 🐙  GitHub:     github.com/mirzatiji87-source
 📍  拠点:       San Francisco, CA (Remote Friendly)
 -----------------------------------------------------------
