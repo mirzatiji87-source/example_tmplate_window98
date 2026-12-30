@@ -37,6 +37,15 @@ export const Desktop: React.FC<DesktopProps> = ({
     e.stopPropagation();
     soundFx.playClick();
     setSelectedId(id);
+
+    // Windows 98-style desktop shortcuts open with a single click.
+    if (id === 'logo-gallery') {
+      soundFx.playEasterEgg();
+      setLogoModalOpen(true);
+    } else {
+      soundFx.playWindowOpen();
+      onOpenWindow(id as WindowId);
+    }
   };
 
   const handleIconDoubleClick = (e: React.MouseEvent, id: WindowId | string) => {
