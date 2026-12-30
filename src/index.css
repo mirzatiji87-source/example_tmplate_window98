@@ -164,3 +164,78 @@ body {
     border: none !important;
   }
 }
+
+
+/* Classic Windows 98-inspired scenic desktop wallpaper */
+.win98-desktop {
+  background-color: #1686b6;
+  background-image:
+    radial-gradient(ellipse 13% 7% at 14% 22%, rgba(255,255,255,.92) 0 48%, transparent 52%),
+    radial-gradient(ellipse 10% 5% at 21% 20%, rgba(255,255,255,.88) 0 48%, transparent 53%),
+    radial-gradient(ellipse 12% 6% at 77% 19%, rgba(255,255,255,.92) 0 48%, transparent 53%),
+    radial-gradient(ellipse 8% 4% at 84% 17%, rgba(255,255,255,.85) 0 48%, transparent 53%),
+    radial-gradient(ellipse 90% 38% at 15% 108%, #6aa94e 0 58%, transparent 59%),
+    radial-gradient(ellipse 76% 36% at 86% 110%, #4b943f 0 59%, transparent 60%),
+    radial-gradient(ellipse 70% 31% at 52% 111%, #2e7d3e 0 58%, transparent 59%),
+    linear-gradient(180deg, #1479bd 0%, #64b9ec 44%, #d7effa 66%, #9ccc62 67%, #4f923d 100%);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+/* Readable, clickable classic Windows 98 title-bar controls */
+.title-bar-controls .win98-control-btn {
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 18px !important;
+  min-width: 18px !important;
+  height: 18px !important;
+  min-height: 18px !important;
+  margin: 0 0 0 2px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  color: #000 !important;
+  background: #c0c0c0 !important;
+  background-image: none !important;
+  border-top: 1px solid #fff !important;
+  border-left: 1px solid #fff !important;
+  border-right: 1px solid #000 !important;
+  border-bottom: 1px solid #000 !important;
+  border-radius: 0 !important;
+  box-shadow: inset 1px 1px #dfdfdf !important;
+  font-family: Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  cursor: default !important;
+  pointer-events: auto !important;
+}
+
+.title-bar-controls .win98-control-btn:active {
+  border-top: 1px solid #000 !important;
+  border-left: 1px solid #000 !important;
+  border-right: 1px solid #fff !important;
+  border-bottom: 1px solid #fff !important;
+  box-shadow: inset 1px 1px #808080 !important;
+}
+
+.title-bar-controls .win98-control-glyph {
+  display: inline-block;
+  color: #000;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 14px;
+  pointer-events: none;
+}
+
+.title-bar-controls .win98-minimize-glyph {
+  transform: translateY(-3px);
+  font-size: 18px;
+}
+
+.title-bar-controls .win98-close-glyph {
+  font-size: 18px;
+  line-height: 14px;
+}
