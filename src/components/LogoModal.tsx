@@ -60,7 +60,7 @@ export const LogoModal: React.FC<LogoModalProps> = ({ currentLang, isOpen, onClo
                 : 'bg-gray-300 border-gray-400 text-gray-700'
             }`}
           >
-            Alex Chen Avatar
+            Mirza Maulana Avatar
           </button>
 
           <button
