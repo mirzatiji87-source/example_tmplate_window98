@@ -119,10 +119,6 @@ export const Desktop: React.FC<DesktopProps> = ({
               key={shortcut.id}
               onClick={(e) => handleIconClick(e, shortcut.id)}
               onDoubleClick={(e) => handleIconDoubleClick(e, shortcut.id)}
-              onTouchEnd={() => {
-                soundFx.playWindowOpen();
-                onOpenWindow(shortcut.id);
-              }}
               className={`desktop-icon-btn group flex flex-col items-center justify-center p-1 rounded-none cursor-pointer w-24 text-center ${
                 isSelected ? 'selected' : ''
               }`}
@@ -171,10 +167,6 @@ export const Desktop: React.FC<DesktopProps> = ({
         <div
           onClick={(e) => handleIconClick(e, 'logo-gallery')}
           onDoubleClick={(e) => handleIconDoubleClick(e, 'logo-gallery')}
-          onTouchEnd={() => {
-            soundFx.playEasterEgg();
-            setLogoModalOpen(true);
-          }}
           className={`desktop-icon-btn group flex flex-col items-center justify-center p-1 rounded-none cursor-pointer w-24 text-center ${
             selectedId === 'logo-gallery' ? 'selected' : ''
           }`}
