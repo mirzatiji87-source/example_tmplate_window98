@@ -79,7 +79,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
     },
     {
       id: 'about',
-      title: `${t.desktopShortcuts.find(s => s.id === 'about')?.title || 'About Alex'} - Notepad`,
+      title: `${t.desktopShortcuts.find(s => s.id === 'about')?.title || 'Tentang Mirza'} - Notepad`,
       isOpen: false,
       isMinimized: false,
       isMaximized: false,
@@ -90,7 +90,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
     },
     {
       id: 'contact',
-      title: `${t.desktopShortcuts.find(s => s.id === 'contact')?.title || 'Contact Alex'} (${t.personal.email})`,
+      title: `${t.desktopShortcuts.find(s => s.id === 'contact')?.title || 'Kontak Mirza'} (${t.personal.email})`,
       isOpen: false,
       isMinimized: false,
       isMaximized: false,
