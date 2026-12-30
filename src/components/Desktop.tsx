@@ -118,7 +118,6 @@ export const Desktop: React.FC<DesktopProps> = ({
             <div
               key={shortcut.id}
               onClick={(e) => handleIconClick(e, shortcut.id)}
-              onDoubleClick={(e) => handleIconDoubleClick(e, shortcut.id)}
               className={`desktop-icon-btn group flex flex-col items-center justify-center p-1 rounded-none cursor-pointer w-24 text-center ${
                 isSelected ? 'selected' : ''
               }`}
@@ -166,7 +165,6 @@ export const Desktop: React.FC<DesktopProps> = ({
         {/* Dedicated Logo & Avatar Gallery Shortcut */}
         <div
           onClick={(e) => handleIconClick(e, 'logo-gallery')}
-          onDoubleClick={(e) => handleIconDoubleClick(e, 'logo-gallery')}
           className={`desktop-icon-btn group flex flex-col items-center justify-center p-1 rounded-none cursor-pointer w-24 text-center ${
             selectedId === 'logo-gallery' ? 'selected' : ''
           }`}
