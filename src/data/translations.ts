@@ -533,7 +533,7 @@ LinkedIn: https://linkedin.com
 Ketik 'help' untuk daftar perintah yang tersedia.
 Ketik 'fastcv' untuk membuka ringkasan CV rekruter.
 Ketik 'projects' untuk melihat daftar proyek.`,
-      prompt: "C:\\ALEX_CHEN>",
+      prompt: "C:\\MIRZA_MAULANA>",
       helpText: `PERINTAH YANG TERSEDIA:
 -----------------------------------------------------------
   help         - Menampilkan bantuan dan daftar perintah
@@ -1021,7 +1021,7 @@ LinkedIn: https://linkedin.com
 Type 'help' to display available commands.
 Type 'fastcv' to view recruiter 1-page resume.
 Type 'projects' to browse software repositories.`,
-      prompt: "C:\\ALEX_CHEN>",
+      prompt: "C:\\MIRZA_MAULANA>",
       helpText: `AVAILABLE COMMANDS:
 -----------------------------------------------------------
   help         - Display this help reference
@@ -1509,7 +1509,7 @@ LinkedIn: https://linkedin.com
 Escriba 'help' para ver la lista de comandos disponibles.
 Escriba 'fastcv' para abrir el resumen de currículum de 1 página.
 Escriba 'projects' para explorar los proyectos de software.`,
-      prompt: "C:\\ALEX_CHEN>",
+      prompt: "C:\\MIRZA_MAULANA>",
       helpText: `COMANDOS DISPONIBLES:
 -----------------------------------------------------------
   help         - Muestra esta lista de ayuda
@@ -1997,7 +1997,7 @@ LinkedIn: https://linkedin.com
 'help' と入力すると利用可能なコマンド一覧を表示します。
 'fastcv' で採用担当者向け1枚要約レジュメを開きます。
 'projects' でプロジェクト一覧を表示します。`,
-      prompt: "C:\\ALEX_CHEN>",
+      prompt: "C:\\MIRZA_MAULANA>",
       helpText: `利用可能なコマンド一覧:
 -----------------------------------------------------------
   help         - コマンドヘルプを表示
