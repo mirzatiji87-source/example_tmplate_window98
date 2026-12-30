@@ -140,7 +140,7 @@ export const SkillsApp: React.FC<SkillsAppProps> = ({ currentLang }) => {
             <div className="flex-1 bg-white border-t-2 border-l-2 border-[#808080] border-r-2 border-b-2 border-white p-2 overflow-y-auto font-mono text-xs">
               <div className="font-bold text-black mb-1 flex items-center gap-1.5">
                 <Monitor className="w-3.5 h-3.5 text-blue-800" />
-                <span>ALEX-DEV-STATION</span>
+                <span>MIRZA-DEV-STATION</span>
               </div>
 
               <div className="pl-4 space-y-2 mt-1">
