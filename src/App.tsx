@@ -32,15 +32,21 @@ import { soundFx } from './utils/soundEffects';
 
 const getInitialWindows = (lang: Language): WindowState[] => {
   const t = TRANSLATIONS[lang];
+  const viewportWidth = typeof window !== 'undefined' ? window.innerWidth : 1366;
+  const canShowStartupWindow = viewportWidth >= 900;
+  const startupWindowX = Math.max(210, Math.min(340, viewportWidth - 760));
+
   return [
     {
       id: 'fast-cv',
       title: `${t.desktopShortcuts.find(s => s.id === 'fast-cv')?.title || 'Fast CV'} - 1-Page Summary`,
-      isOpen: true,
+      // Keep the desktop shortcuts clickable by placing Fast CV to the right.
+      // On narrow screens, start on the desktop with no window covering the icons.
+      isOpen: canShowStartupWindow,
       isMinimized: false,
       isMaximized: false,
       zIndex: 10,
-      position: { x: 30, y: 25 },
+      position: { x: startupWindowX, y: 25 },
       size: { width: 720, height: 540 },
       icon: 'file-text',
     },
@@ -116,7 +122,9 @@ const getInitialWindows = (lang: Language): WindowState[] => {
 export default function App() {
   const [currentLang, setCurrentLang] = useState<Language>('id');
   const [windows, setWindows] = useState<WindowState[]>(() => getInitialWindows('id'));
-  const [activeWindowId, setActiveWindowId] = useState<WindowId | null>('fast-cv');
+  const [activeWindowId, setActiveWindowId] = useState<WindowId | null>(
+    () => windows.find((win) => win.isOpen && !win.isMinimized)?.id ?? null
+  );
   const [clippyOpen, setClippyOpen] = useState(false);
   const [shutdownOpen, setShutdownOpen] = useState(false);
   const [crtEnabled, setCrtEnabled] = useState(false);
