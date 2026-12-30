@@ -22,17 +22,17 @@ export const ClippyDesktopCompanion: React.FC<ClippyDesktopCompanionProps> = ({
   const bubblePhrases: Record<Language, string[]> = {
     id: [
       "Ada yang bisa saya bantu? Klik saya!",
-      "Ingin lihat Fast CV 1-Halaman Alex?",
+      "Ingin lihat Fast CV 1-Halaman Mirza?",
       "Coba buka MS-DOS Prompt atau Proyek!",
     ],
     en: [
-      "Need help exploring Alex's CV? Click me!",
-      "Check out Alex's 1-Page Fast CV!",
+      "Need help exploring Mirza's CV? Click me!",
+      "Check out Mirza's 1-Page Fast CV!",
       "Try MS-DOS Prompt or Device Manager!",
     ],
     es: [
       "¿Necesitas ayuda con el currículum? ¡Haz clic!",
-      "¡Mira el Fast CV de 1 página de Alex!",
+      "¡Mira el Fast CV de 1 página de Mirza!",
       "¡Explora los proyectos destacados!",
     ],
     ja: [
