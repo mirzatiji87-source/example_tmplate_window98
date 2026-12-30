@@ -109,9 +109,9 @@ export const TRANSLATIONS: Record<Language, TranslationData> = {
     flag: "🇮🇩",
     personal: {
       name: "Mirza Maulana",
-      handle: "@alexchen_dev",
+      handle: "@mirza_maulana",
       title: "Senior Full-Stack Software Engineer",
-      email: "alex.chen.engineer@gmail.com",
+      email: "email-belum-ditambahkan@example.com",
       location: "San Francisco, CA (Terbuka untuk Kerja Remote)",
       status: "Tersedia untuk Posisi Senior / Lead Engineer",
       bio: "Software engineer dengan pengalaman 7+ tahun dalam merancang aplikasi web modern performa tinggi, sistem terdistribusi mikroservis, dan arsitektur data skalabel. Berfokus pada kode yang bersih, type-safe, andal, dan ramah pengguna.",
@@ -522,7 +522,7 @@ Saya terbuka untuk:
 
 Silakan jelajahi aplikasi di desktop ini, lihat CV ringkas 1 halaman, atau kirimkan email langsung untuk berdiskusi!
 
-Kontak Email: alex.chen.engineer@gmail.com
+Kontak Email: email-belum-ditambahkan@example.com
 GitHub: https://github.com
 LinkedIn: https://linkedin.com
 `,
@@ -554,9 +554,9 @@ LOKASI: San Francisco, CA (Terbuka untuk Remote Worldwide)
 PRINSIP: "Bangun perangkat lunak yang cepat, andal, dan memecahkan masalah nyata."`,
       contactText: `INFORMASI KONTAK:
 -----------------------------------------------------------
-✉️  Email:     alex.chen.engineer@gmail.com
-💼  LinkedIn:  linkedin.com/in/alexchen-dev
-🐙  GitHub:    github.com/alexchen-eng
+✉️  Email:     email-belum-ditambahkan@example.com
+💼  LinkedIn:  linkedin.com/in/mirza-maulana-506717391
+🐙  GitHub:    github.com/mirzatiji87-source
 📍  Lokasi:    San Francisco, CA (Remote Friendly)
 -----------------------------------------------------------
 Tips: Ketik 'fastcv' untuk membuka CV siap cetak!`,
@@ -577,7 +577,7 @@ Tips: Ketik 'fastcv' untuk membuka CV siap cetak!`,
       },
       {
         keywords: ['kontak', 'email', 'hubungi', 'telepon', 'pesan', 'linkedin'],
-        response: "Anda dapat menghubungi Mirza langsung melalui email di alex.chen.engineer@gmail.com atau melalui LinkedIn. Mirza membalas pesan dalam 24 jam!"
+        response: "Anda dapat menghubungi Mirza langsung melalui email di email-belum-ditambahkan@example.com atau melalui LinkedIn. Mirza membalas pesan dalam 24 jam!"
       },
       {
         keywords: ['pengalaman', 'tahun', 'sejarah', 'kantor', 'karier', 'kuliah'],
@@ -597,9 +597,9 @@ Tips: Ketik 'fastcv' untuk membuka CV siap cetak!`,
     flag: "🇺🇸",
     personal: {
       name: "Mirza Maulana",
-      handle: "@alexchen_dev",
+      handle: "@mirza_maulana",
       title: "Senior Full-Stack Software Engineer",
-      email: "alex.chen.engineer@gmail.com",
+      email: "email-belum-ditambahkan@example.com",
       location: "San Francisco, CA (Open to Worldwide Remote)",
       status: "Available for Senior / Lead Full-Stack Roles",
       bio: "Software engineer with 7+ years of experience building high-performance web applications, scalable distributed backend services, and clean data architectures. Dedicated to type-safe, maintainable, and human-centric software.",
@@ -1010,7 +1010,7 @@ I am currently open to:
 
 Feel free to explore the desktop icons, check out the 1-page Fast CV, or reach out directly by email!
 
-Email: alex.chen.engineer@gmail.com
+Email: email-belum-ditambahkan@example.com
 GitHub: https://github.com
 LinkedIn: https://linkedin.com
 `,
@@ -1042,9 +1042,9 @@ LOCATION: San Francisco, CA (Open to Remote Worldwide)
 PHILOSOPHY: "Build software that feels instant, runs reliably, and solves real problems."`,
       contactText: `CONTACT CHANNELS:
 -----------------------------------------------------------
-✉️  Email:     alex.chen.engineer@gmail.com
-💼  LinkedIn:  linkedin.com/in/alexchen-dev
-🐙  GitHub:    github.com/alexchen-eng
+✉️  Email:     email-belum-ditambahkan@example.com
+💼  LinkedIn:  linkedin.com/in/mirza-maulana-506717391
+🐙  GitHub:    github.com/mirzatiji87-source
 📍  Location:  San Francisco, CA (Remote Friendly)
 -----------------------------------------------------------
 Tip: Type 'fastcv' to view & print the 1-page PDF resume!`,
@@ -1065,7 +1065,7 @@ Tip: Type 'fastcv' to view & print the 1-page PDF resume!`,
       },
       {
         keywords: ['contact', 'email', 'phone', 'reach', 'linkedin', 'message'],
-        response: "You can reach Mirza directly at alex.chen.engineer@gmail.com or via LinkedIn at linkedin.com/in/alexchen-dev. Quick response guaranteed within 24 hours!"
+        response: "You can reach Mirza directly at email-belum-ditambahkan@example.com or via LinkedIn at linkedin.com/in/mirza-maulana-506717391. Quick response guaranteed within 24 hours!"
       },
       {
         keywords: ['experience', 'years', 'history', 'company', 'background', 'education'],
@@ -1085,9 +1085,9 @@ Tip: Type 'fastcv' to view & print the 1-page PDF resume!`,
     flag: "🇪🇸",
     personal: {
       name: "Mirza Maulana",
-      handle: "@alexchen_dev",
+      handle: "@mirza_maulana",
       title: "Ingeniero de Software Full-Stack Senior",
-      email: "alex.chen.engineer@gmail.com",
+      email: "email-belum-ditambahkan@example.com",
       location: "San Francisco, CA (Disponible para Trabajo Remoto)",
       status: "Disponible para Roles Senior / Líder Técnico",
       bio: "Ingeniero de software con más de 7 años de experiencia construyendo aplicaciones web modernas de alto rendimiento, microservicios escalables y arquitecturas de datos seguras. Comprometido con código tipado, robusto y centrado en las personas.",
@@ -1498,7 +1498,7 @@ Actualmente estoy disponible para:
 
 ¡Te invito a explorar los iconos del escritorio, revisar el currículum de 1 página o escribirme un correo electrónico!
 
-Correo: alex.chen.engineer@gmail.com
+Correo: email-belum-ditambahkan@example.com
 GitHub: https://github.com
 LinkedIn: https://linkedin.com
 `,
@@ -1530,9 +1530,9 @@ UBICACIÓN: San Francisco, CA (Disponible para Trabajo Remoto)
 FILOSOFÍA: "Crear software que sea rápido, confiable y resuelva problemas reales."`,
       contactText: `CANALES DE CONTACTO:
 -----------------------------------------------------------
-✉️  Correo:    alex.chen.engineer@gmail.com
-💼  LinkedIn:  linkedin.com/in/alexchen-dev
-🐙  GitHub:    github.com/alexchen-eng
+✉️  Correo:    email-belum-ditambahkan@example.com
+💼  LinkedIn:  linkedin.com/in/mirza-maulana-506717391
+🐙  GitHub:    github.com/mirzatiji87-source
 📍  Ubicación: San Francisco, CA (Remoto)
 -----------------------------------------------------------
 Consejo: ¡Escriba 'fastcv' para abrir el currículum listo para imprimir!`,
@@ -1553,7 +1553,7 @@ Consejo: ¡Escriba 'fastcv' para abrir el currículum listo para imprimir!`,
       },
       {
         keywords: ['contacto', 'correo', 'email', 'telefono', 'linkedin', 'mensaje'],
-        response: "Puedes escribirle a Mirza directamente a alex.chen.engineer@gmail.com o contactarlo por LinkedIn. ¡Suele responder en menos de 24 horas!"
+        response: "Puedes escribirle a Mirza directamente a email-belum-ditambahkan@example.com o contactarlo por LinkedIn. ¡Suele responder en menos de 24 horas!"
       },
       {
         keywords: ['experiencia', 'años', 'historia', 'empresa', 'educacion', 'carrera'],
@@ -1573,9 +1573,9 @@ Consejo: ¡Escriba 'fastcv' para abrir el currículum listo para imprimir!`,
     flag: "🇯🇵",
     personal: {
       name: "Mirza Maulana (アレックス・チェン)",
-      handle: "@alexchen_dev",
+      handle: "@mirza_maulana",
       title: "シニア フルスタック ソフトウェアエンジニア",
-      email: "alex.chen.engineer@gmail.com",
+      email: "email-belum-ditambahkan@example.com",
       location: "米国 サンフランシスコ (リモート勤務対応)",
       status: "シニア / リード エンジニア職に就業可能",
       bio: "7年以上の実務経験を持つソフトウェアエンジニア。高パフォーマンスなWebアプリケーション、スケーラブルなマイクロサービス、信頼性の高いデータ基盤の設計・開発を得意としています。型安全で保守性が高く、ユーザー体験に優れた設計を追求しています。",
@@ -1986,7 +1986,7 @@ Consejo: ¡Escriba 'fastcv' para abrir el currículum listo para imprimir!`,
 
 デスクトップの各アイコンをダブルクリックして、1枚要約レジュメや制作物をご覧ください！
 
-メール: alex.chen.engineer@gmail.com
+メール: email-belum-ditambahkan@example.com
 GitHub: https://github.com
 LinkedIn: https://linkedin.com
 `,
@@ -2018,9 +2018,9 @@ LinkedIn: https://linkedin.com
 設計思想: "高速で、信頼性が高く、本質的な課題を解決するソフトウェアを創る。"`,
       contactText: `連絡先一覧:
 -----------------------------------------------------------
-✉️  メール:     alex.chen.engineer@gmail.com
-💼  LinkedIn:   linkedin.com/in/alexchen-dev
-🐙  GitHub:     github.com/alexchen-eng
+✉️  メール:     email-belum-ditambahkan@example.com
+💼  LinkedIn:   linkedin.com/in/mirza-maulana-506717391
+🐙  GitHub:     github.com/mirzatiji87-source
 📍  拠点:       San Francisco, CA (Remote Friendly)
 -----------------------------------------------------------
 ヒント: 'fastcv' と入力すると印刷用レジュメが開きます！`,
@@ -2041,7 +2041,7 @@ LinkedIn: https://linkedin.com
       },
       {
         keywords: ['連絡', 'メール', '問い合わせ', 'contact', 'linkedin'],
-        response: "Mirza へのご連絡は alex.chen.engineer@gmail.com または LinkedIn から直接可能です。通常24時間以内にご返信いたします！"
+        response: "Mirza へのご連絡は email-belum-ditambahkan@example.com または LinkedIn から直接可能です。通常24時間以内にご返信いたします！"
       },
       {
         keywords: ['経歴', '職歴', '学歴', '大学', '何年', '経験'],
