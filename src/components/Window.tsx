@@ -139,7 +139,9 @@ export const Window: React.FC<WindowProps> = ({
           position: 'absolute',
           width: `${windowState.size.width}px`,
           height: `${windowState.size.height}px`,
-          maxWidth: '96vw',
+          maxWidth: typeof window !== 'undefined' && window.innerWidth >= 900
+            ? `calc(100vw - ${position.x + 16}px)`
+            : '96vw',
           maxHeight: 'calc(92vh - 36px)',
         }}
         className={frameClass}
