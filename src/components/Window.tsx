@@ -1,4 +1,4 @@
-import React, { useRef } from 'react';
+import React, { useRef, useState } from 'react';
 import Draggable from 'react-draggable';
 import { WindowState } from '../types/portfolio';
 import { soundFx } from '../utils/soundEffects';
@@ -25,6 +25,7 @@ export const Window: React.FC<WindowProps> = ({
   children,
 }) => {
   const nodeRef = useRef<HTMLDivElement>(null);
+  const [windowPosition, setWindowPosition] = useState(windowState.position);
 
   if (!windowState.isOpen || windowState.isMinimized) {
     return null;
@@ -40,10 +41,13 @@ export const Window: React.FC<WindowProps> = ({
       handle=".title-bar"
       bounds="parent"
       disabled={isMaximized}
-      defaultPosition={windowState.position}
+      position={isMaximized ? { x: 0, y: 0 } : windowPosition}
       onStart={() => {
         onFocus();
         soundFx.playClick();
+      }}
+      onDrag={(_event: unknown, data: { x: number; y: number }) => {
+        if (!isMaximized) setWindowPosition({ x: data.x, y: data.y });
       }}
     >
       <div
@@ -60,7 +64,6 @@ export const Window: React.FC<WindowProps> = ({
                 bottom: '36px',
                 width: '100%',
                 height: 'calc(100% - 36px)',
-                transform: 'none !important',
               }
             : {
                 width: `${windowState.size.width}px`,
