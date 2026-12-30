@@ -34,7 +34,9 @@ const getInitialWindows = (lang: Language): WindowState[] => {
   const t = TRANSLATIONS[lang];
   const viewportWidth = typeof window !== 'undefined' ? window.innerWidth : 1366;
   const canShowStartupWindow = viewportWidth >= 900;
-  const startupWindowX = Math.max(210, Math.min(340, viewportWidth - 760));
+  const startupWindowX = viewportWidth >= 900
+    ? Math.max(240, Math.min(340, viewportWidth - 760))
+    : 8;
 
   return [
     {
@@ -68,7 +70,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 12,
-      position: { x: startupWindowX + 48, y: 75 },
+      position: { x: startupWindowX + 24, y: 75 },
       size: { width: 620, height: 510 },
       icon: 'cpu',
     },
@@ -79,7 +81,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 13,
-      position: { x: startupWindowX + 72, y: 95 },
+      position: { x: startupWindowX + 24, y: 95 },
       size: { width: 640, height: 420 },
       icon: 'terminal',
     },
@@ -90,7 +92,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 14,
-      position: { x: startupWindowX + 96, y: 115 },
+      position: { x: startupWindowX + 24, y: 115 },
       size: { width: 580, height: 480 },
       icon: 'file-code',
     },
@@ -101,7 +103,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 15,
-      position: { x: startupWindowX + 120, y: 135 },
+      position: { x: startupWindowX + 24, y: 135 },
       size: { width: 540, height: 460 },
       icon: 'mail',
     },
@@ -112,7 +114,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 16,
-      position: { x: startupWindowX + 144, y: 85 },
+      position: { x: startupWindowX + 24, y: 85 },
       size: { width: 440, height: 460 },
       icon: 'disc',
     },
