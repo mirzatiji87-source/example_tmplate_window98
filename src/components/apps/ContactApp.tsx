@@ -27,7 +27,7 @@ export const ContactApp: React.FC<ContactAppProps> = ({ currentLang }) => {
   const handleSend = (e: React.FormEvent) => {
     e.preventDefault();
     soundFx.playEasterEgg();
-    const mailto = `mailto:${t.personal.email}?subject=${encodeURIComponent(subject || 'Inquiry from Windows 98 Portfolio')}&body=${encodeURIComponent(`Halo Alex,\n\nDari: ${senderName} (${senderEmail})\n\n${message}`)}`;
+    const mailto = `mailto:${t.personal.email}?subject=${encodeURIComponent(subject || 'Inquiry from Windows 98 Portfolio')}&body=${encodeURIComponent(`Halo Mirza,\n\nDari: ${senderName} (${senderEmail})\n\n${message}`)}`;
     window.open(mailto, '_blank');
     setSentSuccess(true);
   };
