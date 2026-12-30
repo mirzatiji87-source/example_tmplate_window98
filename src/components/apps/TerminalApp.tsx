@@ -125,7 +125,7 @@ Type 'lang <id|en|es|ja>' to switch system language.`,
       if (onOpenWindow) onOpenWindow('about');
       setHistory(prev => [
         ...prev,
-        { command: trimmed, output: `Opening About Alex (Notepad)...` }
+        { command: trimmed, output: `Opening Tentang Mirza (Notepad)...` }
       ]);
       setInput('');
       return;
