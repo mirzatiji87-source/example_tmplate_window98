@@ -80,29 +80,44 @@ export const Window: React.FC<WindowProps> = ({
 
           <div className="title-bar-controls flex items-center shrink-0">
             <button
+              type="button"
+              className="win98-control-btn"
               aria-label="Minimize"
+              title="Minimize"
               onClick={(e) => {
                 e.stopPropagation();
                 soundFx.playClick();
                 onMinimize();
               }}
-            />
+            >
+              <span className="win98-control-glyph win98-minimize-glyph" aria-hidden="true">_</span>
+            </button>
             <button
+              type="button"
+              className="win98-control-btn"
               aria-label={isMaximized ? "Restore" : "Maximize"}
+              title={isMaximized ? "Restore" : "Maximize"}
               onClick={(e) => {
                 e.stopPropagation();
                 soundFx.playClick();
                 onMaximize();
               }}
-            />
+            >
+              <span className="win98-control-glyph" aria-hidden="true">{isMaximized ? "❐" : "□"}</span>
+            </button>
             <button
+              type="button"
+              className="win98-control-btn win98-close-btn"
               aria-label="Close"
+              title="Close"
               onClick={(e) => {
                 e.stopPropagation();
                 soundFx.playClick();
                 onClose();
               }}
-            />
+            >
+              <span className="win98-control-glyph win98-close-glyph" aria-hidden="true">×</span>
+            </button>
           </div>
         </div>
 
