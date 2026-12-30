@@ -29,14 +29,14 @@ export const ClippyAI: React.FC<ClippyAIProps> = ({
   const getInitialMessage = (lang: Language): string => {
     switch (lang) {
       case 'id':
-        return `Halo! Saya Clippy, asisten cerdas Windows 98. Ada yang bisa saya bantu terkait resume 1-halaman, proyek unggulan, atau informasi kontak Alex Chen?`;
+        return `Halo! Saya Clippy, asisten cerdas Windows 98. Ada yang bisa saya bantu terkait resume 1-halaman, proyek unggulan, atau informasi kontak Mirza Maulana?`;
       case 'es':
-        return `¡Hola! Soy Clippy, tu asistente de Windows 98. ¿En qué puedo ayudarte respecto al currículum, proyectos destacados o contacto de Alex Chen?`;
+        return `¡Hola! Soy Clippy, tu asistente de Windows 98. ¿En qué puedo ayudarte respecto al currículum, proyectos destacados o contacto de Mirza Maulana?`;
       case 'ja':
-        return `こんにちは！Windows 98アシスタントのClippyです。Alex Chenの1ページ履歴書、プロジェクト一覧、スキルについて質問はありますか？`;
+        return `こんにちは！Windows 98アシスタントのClippyです。Mirza Maulanaの1ページ履歴書、プロジェクト一覧、スキルについて質問はありますか？`;
       case 'en':
       default:
-        return `Hi! I'm Clippy, your Windows 98 assistant. How can I help you explore Alex Chen's 1-page resume, skills, or featured projects?`;
+        return `Hi! I'm Clippy, your Windows 98 assistant. How can I help you explore Mirza Maulana's 1-page resume, skills, or featured projects?`;
     }
   };
 
@@ -77,12 +77,12 @@ export const ClippyAI: React.FC<ClippyAIProps> = ({
       let botReply = matched
         ? matched.response
         : currentLang === 'id'
-        ? `Saya dapat membantu Anda membuka Resume 1-Halaman, Proyek Unggulan, atau Formulir Kontak Alex Chen.`
+        ? `Saya dapat membantu Anda membuka Resume 1-Halaman, Proyek Unggulan, atau Formulir Kontak Mirza Maulana.`
         : currentLang === 'es'
-        ? `Puedo ayudarte a abrir el Currículum de 1 página, los Proyectos destacados o el formulario de contacto de Alex.`
+        ? `Puedo ayudarte a abrir el Currículum de 1 página, los Proyectos destacados o el formulario de contacto de Mirza.`
         : currentLang === 'ja'
         ? `履歴書（1ページサマリー）、プロジェクト一覧、または連絡先をご案内できます。`
-        : `I can help you open Alex's 1-Page Fast CV, Project Catalog, or Contact form.`;
+        : `I can help you open Mirza's 1-Page Fast CV, Project Catalog, or Contact form.`;
 
       let action: { label: string; windowId: WindowId } | undefined = undefined;
 
@@ -106,32 +106,32 @@ export const ClippyAI: React.FC<ClippyAIProps> = ({
     switch (currentLang) {
       case 'id':
         return [
-          { label: "⚡ Resume Cepat", query: "Bisa lihat resume cepat Alex Chen?" },
-          { label: "💼 Proyek Utama", query: "Apa saja proyek unggulan Alex?" },
-          { label: "🛠️ Keahlian Teknis", query: "Apa keahlian teknis Alex Chen?" },
-          { label: "✉️ Hubungi Alex", query: "Bagaimana cara menghubungi Alex?" },
+          { label: "⚡ Resume Cepat", query: "Bisa lihat resume cepat Mirza Maulana?" },
+          { label: "💼 Proyek Utama", query: "Apa saja proyek unggulan Mirza?" },
+          { label: "🛠️ Keahlian Teknis", query: "Apa keahlian teknis Mirza Maulana?" },
+          { label: "✉️ Hubungi Mirza", query: "Bagaimana cara menghubungi Mirza?" },
         ];
       case 'es':
         return [
-          { label: "⚡ Currículum 1-Pág", query: "¿Puedo ver el resumen rápido de Alex?" },
-          { label: "💼 Proyectos", query: "¿Cuáles son los proyectos destacados de Alex?" },
-          { label: "🛠️ Habilidades", query: "¿Cuáles son las habilidades técnicas de Alex?" },
-          { label: "✉️ Contactar", query: "¿Cómo contactar a Alex Chen?" },
+          { label: "⚡ Currículum 1-Pág", query: "¿Puedo ver el resumen rápido de Mirza?" },
+          { label: "💼 Proyectos", query: "¿Cuáles son los proyectos destacados de Mirza?" },
+          { label: "🛠️ Habilidades", query: "¿Cuáles son las habilidades técnicas de Mirza?" },
+          { label: "✉️ Contactar", query: "¿Cómo contactar a Mirza Maulana?" },
         ];
       case 'ja':
         return [
-          { label: "⚡ 履歴書 1ページ", query: "Alex Chenのレジュメを見せてください" },
+          { label: "⚡ 履歴書 1ページ", query: "Mirza Maulanaのレジュメを見せてください" },
           { label: "💼 主なプロジェクト", query: "主なプロジェクトは何ですか？" },
           { label: "🛠️ 保有技術", query: "技術スタックについて教えてください" },
-          { label: "✉️ 連絡先", query: "Alexへの連絡方法を教えてください" },
+          { label: "✉️ 連絡先", query: "Mirzaへの連絡方法を教えてください" },
         ];
       case 'en':
       default:
         return [
-          { label: "⚡ Fast 1-Page CV", query: "Can I see Alex's quick resume?" },
-          { label: "💼 Key Projects", query: "Show me Alex's featured projects" },
-          { label: "🛠️ Tech Skills", query: "What are Alex's technical skills?" },
-          { label: "✉️ Contact Alex", query: "How do I reach out to Alex?" },
+          { label: "⚡ Fast 1-Page CV", query: "Can I see Mirza's quick resume?" },
+          { label: "💼 Key Projects", query: "Show me Mirza's featured projects" },
+          { label: "🛠️ Tech Skills", query: "What are Mirza's technical skills?" },
+          { label: "✉️ Contact Mirza", query: "How do I reach out to Mirza?" },
         ];
     }
   };
