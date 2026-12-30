@@ -153,7 +153,7 @@ export const Taskbar: React.FC<TaskbarProps> = ({
                 className="w-full text-left px-2 py-1.5 hover:bg-[#000080] hover:text-white text-black flex items-center gap-2"
               >
                 <RetroIcon name="about" size={20} />
-                <span>{t.desktopShortcuts.find(s => s.id === 'about')?.title || 'About Alex'}</span>
+                <span>{t.desktopShortcuts.find(s => s.id === 'about')?.title || 'Tentang Mirza'}</span>
               </button>
 
               <button
@@ -161,7 +161,7 @@ export const Taskbar: React.FC<TaskbarProps> = ({
                 className="w-full text-left px-2 py-1.5 hover:bg-[#000080] hover:text-white text-black flex items-center gap-2"
               >
                 <RetroIcon name="contact" size={20} />
-                <span>{t.desktopShortcuts.find(s => s.id === 'contact')?.title || 'Contact Alex'}</span>
+                <span>{t.desktopShortcuts.find(s => s.id === 'contact')?.title || 'Kontak Mirza'}</span>
               </button>
 
               <button
