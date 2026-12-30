@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/example_tmplate_window98/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
