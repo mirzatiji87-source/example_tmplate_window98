@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { WindowId, WindowState, Language } from './types/portfolio';
 import { TRANSLATIONS } from './data/translations';
 import { Desktop } from './components/Desktop';
@@ -33,7 +33,6 @@ import { soundFx } from './utils/soundEffects';
 const getInitialWindows = (lang: Language): WindowState[] => {
   const t = TRANSLATIONS[lang];
   const viewportWidth = typeof window !== 'undefined' ? window.innerWidth : 1366;
-  const canShowStartupWindow = viewportWidth >= 900;
   const startupWindowX = viewportWidth >= 900
     ? Math.max(240, Math.min(340, viewportWidth - 760))
     : 8;
@@ -44,7 +43,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       title: `${t.desktopShortcuts.find(s => s.id === 'fast-cv')?.title || 'Fast CV'} - 1-Page Summary`,
       // Keep the desktop shortcuts clickable by placing Fast CV to the right.
       // On narrow screens, start on the desktop with no window covering the icons.
-      isOpen: canShowStartupWindow,
+      isOpen: false,
       isMinimized: false,
       isMaximized: false,
       zIndex: 10,
@@ -124,13 +123,11 @@ const getInitialWindows = (lang: Language): WindowState[] => {
 export default function App() {
   const [currentLang, setCurrentLang] = useState<Language>('id');
   const [windows, setWindows] = useState<WindowState[]>(() => getInitialWindows('id'));
-  const [activeWindowId, setActiveWindowId] = useState<WindowId | null>(
-    () => windows.find((win) => win.isOpen && !win.isMinimized)?.id ?? null
-  );
+  const [activeWindowId, setActiveWindowId] = useState<WindowId | null>(null);
   const [clippyOpen, setClippyOpen] = useState(false);
   const [shutdownOpen, setShutdownOpen] = useState(false);
   const [crtEnabled, setCrtEnabled] = useState(false);
-  const [highestZIndex, setHighestZIndex] = useState(20);
+  const highestZIndex = useRef(20);
 
   // Switch language and update window titles while preserving open/position state
   const handleSetLanguage = useCallback((newLang: Language) => {
@@ -155,8 +152,9 @@ export default function App() {
   }, []);
 
   const focusWindow = useCallback((id: WindowId, open = false) => {
-    const nextZIndex = highestZIndex + 1;
-    setHighestZIndex(nextZIndex);
+    highestZIndex.current += 1;
+    const nextZIndex = highestZIndex.current;
+
     setWindows((prevWindows) =>
       prevWindows.map((win) =>
         win.id === id
@@ -170,7 +168,7 @@ export default function App() {
       )
     );
     setActiveWindowId(id);
-  }, [highestZIndex]);
+  }, []);
 
   const bringToFront = useCallback((id: WindowId) => {
     focusWindow(id, false);
