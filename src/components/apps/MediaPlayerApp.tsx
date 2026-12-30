@@ -11,7 +11,7 @@ interface Track {
 }
 
 const PLAYLIST: Track[] = [
-  { title: "Windows 98 Ambient Symphony", artist: "Alex Chen (Synth DSP)", duration: "03:42", bpm: 128, genre: "Classic MIDI" },
+  { title: "Windows 98 Ambient Symphony", artist: "Mirza Maulana (Synth DSP)", duration: "03:42", bpm: 128, genre: "Classic MIDI" },
   { title: "Distributed System Pulse", artist: "Kernel Studio", duration: "02:55", bpm: 110, genre: "Chiptune" },
   { title: "Dial-Up Moonlight (56kbps)", artist: "W98 Sound System", duration: "04:10", bpm: 95, genre: "Retro Wave" },
   { title: "Clean Code & Fast Latency", artist: "Dev Collective", duration: "03:15", bpm: 135, genre: "Electronic" },
