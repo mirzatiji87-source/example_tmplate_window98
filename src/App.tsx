@@ -57,7 +57,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 11,
-      position: { x: 70, y: 55 },
+      position: { x: startupWindowX + 24, y: 55 },
       size: { width: 780, height: 530 },
       icon: 'folder-git2',
     },
@@ -68,7 +68,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 12,
-      position: { x: 110, y: 75 },
+      position: { x: startupWindowX + 48, y: 75 },
       size: { width: 620, height: 510 },
       icon: 'cpu',
     },
@@ -79,7 +79,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 13,
-      position: { x: 140, y: 95 },
+      position: { x: startupWindowX + 72, y: 95 },
       size: { width: 640, height: 420 },
       icon: 'terminal',
     },
@@ -90,7 +90,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 14,
-      position: { x: 170, y: 115 },
+      position: { x: startupWindowX + 96, y: 115 },
       size: { width: 580, height: 480 },
       icon: 'file-code',
     },
@@ -101,7 +101,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 15,
-      position: { x: 190, y: 135 },
+      position: { x: startupWindowX + 120, y: 135 },
       size: { width: 540, height: 460 },
       icon: 'mail',
     },
@@ -112,7 +112,7 @@ const getInitialWindows = (lang: Language): WindowState[] => {
       isMinimized: false,
       isMaximized: false,
       zIndex: 16,
-      position: { x: 220, y: 85 },
+      position: { x: startupWindowX + 144, y: 85 },
       size: { width: 440, height: 460 },
       icon: 'disc',
     },
@@ -152,26 +152,32 @@ export default function App() {
     return () => window.removeEventListener('click', handleFirstUserGesture);
   }, []);
 
-  const bringToFront = useCallback((id: WindowId) => {
-    setHighestZIndex((prev) => {
-      const nextZ = prev + 1;
-      setWindows((prevWindows) =>
-        prevWindows.map((w) =>
-          w.id === id ? { ...w, zIndex: nextZ, isMinimized: false } : w
-        )
-      );
-      return nextZ;
-    });
+  const focusWindow = useCallback((id: WindowId, open = false) => {
+    const nextZIndex = highestZIndex + 1;
+    setHighestZIndex(nextZIndex);
+    setWindows((prevWindows) =>
+      prevWindows.map((win) =>
+        win.id === id
+          ? {
+              ...win,
+              isOpen: open ? true : win.isOpen,
+              isMinimized: false,
+              zIndex: nextZIndex,
+            }
+          : win
+      )
+    );
     setActiveWindowId(id);
-  }, []);
+  }, [highestZIndex]);
+
+  const bringToFront = useCallback((id: WindowId) => {
+    focusWindow(id, false);
+  }, [focusWindow]);
 
   const handleOpenWindow = useCallback((id: WindowId) => {
     soundFx.playWindowOpen();
-    setWindows((prev) =>
-      prev.map((w) => (w.id === id ? { ...w, isOpen: true, isMinimized: false } : w))
-    );
-    bringToFront(id);
-  }, [bringToFront]);
+    focusWindow(id, true);
+  }, [focusWindow]);
 
   const handleCloseWindow = useCallback((id: WindowId) => {
     setWindows((prev) =>
