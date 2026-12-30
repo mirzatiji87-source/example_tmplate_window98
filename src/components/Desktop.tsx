@@ -34,28 +34,23 @@ export const Desktop: React.FC<DesktopProps> = ({
   const t = TRANSLATIONS[currentLang];
 
   const handleIconClick = (e: React.MouseEvent, id: WindowId | string) => {
+    e.preventDefault();
     e.stopPropagation();
-    soundFx.playClick();
     setSelectedId(id);
 
-    // Windows 98-style desktop shortcuts open with a single click.
+    // Open first so optional audio can never block the navigation action.
     if (id === 'logo-gallery') {
-      soundFx.playEasterEgg();
       setLogoModalOpen(true);
     } else {
-      soundFx.playWindowOpen();
       onOpenWindow(id as WindowId);
     }
-  };
 
-  const handleIconDoubleClick = (e: React.MouseEvent, id: WindowId | string) => {
-    e.stopPropagation();
-    if (id === 'logo-gallery') {
-      soundFx.playEasterEgg();
-      setLogoModalOpen(true);
-    } else {
-      soundFx.playWindowOpen();
-      onOpenWindow(id as WindowId);
+    try {
+      soundFx.playClick();
+      if (id === 'logo-gallery') soundFx.playEasterEgg();
+      else soundFx.playWindowOpen();
+    } catch {
+      // Audio is optional; opening the selected app must still work.
     }
   };
 
@@ -108,15 +103,17 @@ export const Desktop: React.FC<DesktopProps> = ({
       </div>
 
       {/* Desktop Icons Grid */}
-      <div className="p-3 grid grid-flow-col grid-rows-6 gap-y-3.5 gap-x-4 max-h-full w-fit">
+      <div className="relative z-[100] p-3 grid grid-flow-col grid-rows-6 gap-y-3.5 gap-x-4 max-h-full w-fit">
         {/* Standard Shortcuts */}
         {t.desktopShortcuts.map((shortcut) => {
           const isSelected = selectedId === shortcut.id;
           const isFastCV = shortcut.id === 'fast-cv';
 
           return (
-            <div
+            <button
+              type="button"
               key={shortcut.id}
+              aria-label={shortcut.title}
               onClick={(e) => handleIconClick(e, shortcut.id)}
               className={`desktop-icon-btn group flex flex-col items-center justify-center p-1 rounded-none cursor-pointer w-24 text-center ${
                 isSelected ? 'selected' : ''
@@ -158,14 +155,16 @@ export const Desktop: React.FC<DesktopProps> = ({
               >
                 {shortcut.title}
               </span>
-            </div>
+            </button>
           );
         })}
 
         {/* Dedicated Logo & Avatar Gallery Shortcut */}
-        <div
+        <button
+          type="button"
+          aria-label="Identitas Logo"
           onClick={(e) => handleIconClick(e, 'logo-gallery')}
-          className={`desktop-icon-btn group flex flex-col items-center justify-center p-1 rounded-none cursor-pointer w-24 text-center ${
+          className={`desktop-icon-btn relative z-[100] group flex flex-col items-center justify-center p-1 rounded-none cursor-pointer w-24 text-center ${
             selectedId === 'logo-gallery' ? 'selected' : ''
           }`}
         >
@@ -184,7 +183,7 @@ export const Desktop: React.FC<DesktopProps> = ({
           <span className="icon-label mt-1 px-1 py-0.5 text-[11px] font-sans text-white win98-shadow-text max-w-full break-words leading-tight">
             Identitas_Logo.ico
           </span>
-        </div>
+        </button>
       </div>
 
       {/* Right Click Desktop Context Menu */}
